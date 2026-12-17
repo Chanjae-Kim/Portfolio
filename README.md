@@ -16,7 +16,7 @@
 실무 코드는 회사·고객사 자산이므로 **원본 소스를 싣지 않았습니다.** 대신
 
 1. **[프로젝트 문서](projects/)** — 각 프로젝트의 상황, 맡은 역할, 구조, 문제 해결 과정, 성과
-2. **[재작성 예시 코드](samples/)** — 실무에서 쓴 기법을 일반화해 **새로 작성한** 작은 예제 (빌드·테스트 포함)
+2. **[재작성 예시 코드](samples/)** — 실무에서 쓴 기법을 일반화해 **새로 작성한** 작은 예제와 개인 프로젝트 (빌드·테스트 포함)
 
 로 구성했습니다. 예시 코드에는 회사 코드, 고객 정보, 실제 프로토콜 사양이 들어 있지 않습니다.
 
@@ -43,6 +43,7 @@
 | [FrameCodec](samples/FrameCodec/) | C# | TCP/시리얼 스트림의 분할·병합 수신, 쓰레기 바이트 재동기화, CRC 검증 | FMS, BIS 중계 서버 재구현 |
 | [DriverPluginHost](samples/DriverPluginHost/) | C# | 장비 드라이버를 DLL 로 분리하고 버전을 관리하는 플러그인 구조 | 예방진단 I/O Driver |
 | [arrival-eta](samples/arrival-eta/) | C++17 | 정류장 도착예정 계산: 앞차/뒤차 분리, 지나친 정류장, 순환노선 종점 처리 | BIS 가공서버 |
+| [IocpServer](samples/IocpServer/) | C++17 | Windows IOCP TCP 서버: AcceptEx, 세션 수명 관리, 패킷 조립, send 큐, 핸들러 분리, 크래시 덤프 | 개인 프로젝트 |
 
 모두 외부 장비 없이 빌드·테스트가 돌아갑니다. 실행 방법은 [samples/README.md](samples/README.md) 참고.
 
